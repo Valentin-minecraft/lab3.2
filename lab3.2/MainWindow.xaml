@@ -1,0 +1,12 @@
+﻿<Window x:Class="Runaway.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Height="400" Width="600">
+    <Canvas Name="MainCanvas" Background="LightGray">
+        <Button Name="RunawayButton"
+                Content="не поймаешь"
+                Width="100" Height="40"
+                Canvas.Left="200" Canvas.Top="150"
+                MouseEnter="RunawayButton_MouseEnter"/>
+    </Canvas>
+</Window>
